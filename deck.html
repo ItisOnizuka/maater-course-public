@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <!-- MAATER favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Digital Marketing | Deck format | MAATER</title>
+  <meta name="description" content="Deck-format version of the Digital Marketing course, M2 IBM. Working version.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f5f0e7;
+      --paper-light: #fbf8f2;
+      --ink: #171512;
+      --night: #0b0b0b;
+      --ivory: #f5f0e7;
+      --gold: #b08d57;
+      --gold-text: #705326;
+      --rule: #d4c8b6;
+      --muted: #615a50;
+      --max: 1180px;
+      --reading: 820px;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: Inter, "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    a { color: var(--gold-text); text-underline-offset: 0.2em; }
+    a:hover { color: var(--ink); }
+    :focus-visible { outline: 3px solid #8a642f; outline-offset: 4px; }
+    .skip { position: absolute; left: 1rem; top: -5rem; z-index: 200; background: var(--ivory); color: var(--ink); padding: 0.7rem 1rem; }
+    .skip:focus { top: 1rem; }
+
+    .masthead { background: var(--night); color: var(--ivory); padding: 1.3rem 24px 0; }
+    .mast-inner { max-width: var(--max); margin: 0 auto; }
+    .brandline { display: flex; justify-content: space-between; align-items: baseline; gap: 2rem; padding-bottom: 1.2rem; border-bottom: 1px solid #474137; font-size: 0.72rem; letter-spacing: 0.13em; text-transform: uppercase; }
+    .brandline strong { color: #e6d0aa; font-weight: 600; }
+    .brandline span:last-child { color: #b9af9f; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: clamp(2rem, 6vw, 6rem); align-items: end; padding: clamp(3rem, 7vw, 6rem) 0 2.6rem; }
+    .kicker { margin: 0 0 0.9rem; color: #d7bf94; font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; }
+    .deck-tag { display: inline-block; margin-left: 0.6rem; padding: 0.12rem 0.45rem; border: 1px solid #8f7a57; color: #e6d0aa; font-size: 0.62rem; letter-spacing: 0.12em; vertical-align: middle; }
+    .print-only { display: none; }
+    h1 { font-family: var(--serif); font-size: clamp(4.6rem, 10.5vw, 8.6rem); font-weight: 500; line-height: 0.78; letter-spacing: -0.055em; margin: 0; }
+    h1 span { display: block; }
+    .tagline { font-family: var(--serif); font-style: italic; font-size: clamp(1.5rem, 2.8vw, 2.2rem); color: #e4cda7; margin: 1.5rem 0 0; }
+    .hero-note { border-left: 1px solid #615744; padding-left: 1.5rem; }
+    .hero-note p { margin: 0 0 1rem; color: #d4ccbf; font-size: 0.94rem; }
+    .hero-note .small { color: #998f80; font-size: 0.76rem; line-height: 1.5; margin: 0.7rem 0 0; }
+    .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 1.2rem; min-height: 50px; padding: 0.75rem 1rem; background: var(--gold); color: var(--night); text-decoration: none; font-weight: 700; border: 1px solid var(--gold); }
+    .button:hover { background: #d0aa6d; color: var(--night); }
+    .button span { font-size: 0.66rem; letter-spacing: 0.12em; font-weight: 700; }
+
+    .deck-nav { position: sticky; top: 0; z-index: 80; background: rgba(245, 240, 231, 0.96); border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+    .deck-nav-inner { max-width: var(--max); margin: 0 auto; padding: 0 24px; display: flex; gap: 0.2rem; overflow-x: auto; }
+    .deck-nav a { flex: 0 0 auto; padding: 0.7rem 0.65rem; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; color: #4e483f; border-bottom: 2px solid transparent; }
+    .deck-nav a:hover { color: var(--gold-text); border-color: var(--gold); }
+    .deck-nav .num { color: var(--gold-text); font-weight: 700; margin-right: 0.3rem; }
+
+    .page { max-width: var(--max); margin: 0 auto; padding: 0 24px 5rem; }
+    .agenda { padding: 3.2rem 0 4rem; border-bottom: 1px solid var(--rule); }
+    .agenda-head { display: flex; justify-content: space-between; align-items: baseline; gap: 2rem; margin-bottom: 1.6rem; }
+    .agenda h2 { font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1; font-weight: 500; margin: 0; letter-spacing: -0.03em; }
+    .agenda-head p { margin: 0; color: var(--muted); font-size: 0.82rem; max-width: 34ch; text-align: right; }
+    .agenda-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+    .agenda-grid a { display: block; background: var(--paper-light); padding: 1.1rem 1.2rem; text-decoration: none; color: var(--ink); min-height: 126px; }
+    .agenda-grid a:hover { background: #f3ead9; }
+    .agenda-grid .num { display: block; font-family: var(--serif); font-size: 2.1rem; color: var(--gold-text); line-height: 1; }
+    .agenda-grid strong { display: block; font-size: 0.92rem; margin: 0.35rem 0 0.2rem; }
+    .agenda-grid span { display: block; font-size: 0.78rem; line-height: 1.45; color: var(--muted); }
+
+    .deck-section { padding: 4.2rem 0 1rem; border-bottom: 1px solid var(--rule); scroll-margin-top: 3rem; }
+    .section-head { display: grid; grid-template-columns: 5.4rem 1fr; gap: 1.2rem; align-items: start; margin-bottom: 1.6rem; }
+    .section-num { font-family: var(--serif); font-size: clamp(3.4rem, 7vw, 5.2rem); line-height: 0.8; color: var(--gold-text); font-weight: 500; }
+    .section-label { margin: 0 0 0.5rem; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-text); font-weight: 700; }
+    h2 { font-family: var(--serif); font-size: clamp(2.5rem, 5.5vw, 4.2rem); line-height: 0.96; letter-spacing: -0.035em; font-weight: 500; margin: 0; max-width: 18ch; }
+    h3 { font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.05; letter-spacing: -0.015em; font-weight: 600; margin: 2.5rem 0 0.6rem; }
+    h4 { margin: 1.8rem 0 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-text); }
+    p { margin: 0 0 1.05rem; }
+    .lead { font-family: var(--serif); font-size: clamp(1.35rem, 2.7vw, 1.85rem); line-height: 1.35; color: #302b24; max-width: 42ch; }
+    .deck-section > p,
+    .deck-section > .lead,
+    .deck-section > .note,
+    .deck-section > .rule-list,
+    .deck-section > .clip-card,
+    .deck-section > .checklist { max-width: 74ch; }
+    .note { margin: 1.8rem 0; padding: 1rem 1.1rem 1rem 1.3rem; border-left: 3px solid var(--gold); background: var(--paper-light); font-size: 0.93rem; }
+    .note p:last-child { margin-bottom: 0; }
+    .rule-list { list-style: none; margin: 1.2rem 0 2rem; padding: 0; }
+    .rule-list li { padding: 0.8rem 0; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.9rem; }
+    .rule-list li:last-child { border-bottom: 1px solid var(--rule); }
+    .rule-list .index { font-family: var(--serif); font-size: 1.3rem; color: var(--gold-text); line-height: 1.1; }
+    .rule-list strong { display: block; font-size: 0.94rem; margin-bottom: 0.1rem; }
+    .rule-list span { color: var(--muted); font-size: 0.9rem; }
+    .pullquote { margin: 2.4rem 0; padding: 1.8rem; background: var(--night); color: var(--ivory); font-family: var(--serif); font-size: clamp(1.6rem, 3.6vw, 2.3rem); font-style: italic; line-height: 1.2; }
+    .pullquote strong { color: #dfc491; font-weight: 500; }
+
+    .three-up { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.6rem 0 2rem; }
+    .three-up div { border-top: 1px solid var(--gold); padding-top: 0.75rem; }
+    .three-up strong { display: block; font-family: var(--serif); font-size: 1.3rem; line-height: 1.1; margin-bottom: 0.3rem; }
+    .three-up p { font-size: 0.87rem; color: var(--muted); margin: 0; }
+
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 1.8rem 0; }
+    .stat { background: var(--paper); padding: 0.9rem; }
+    .stat b { display: block; font-family: var(--serif); font-size: 1.9rem; font-weight: 600; color: var(--gold-text); line-height: 1; }
+    .stat span { display: block; font-size: 0.73rem; line-height: 1.4; color: var(--muted); margin-top: 0.35rem; }
+
+    .figure { margin: 1.9rem 0 2.1rem; }
+    .figure img { display: block; width: 100%; height: auto; border: 1px solid #2a2620; background: var(--night); }
+    .figure figcaption { margin-top: 0.6rem; font-size: 0.76rem; line-height: 1.5; color: var(--muted); }
+    .figure .source { display: block; margin-top: 0.2rem; font-size: 0.7rem; }
+    .figure .source a { color: var(--gold-text); }
+
+    .tool-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.8rem 0 2.2rem; }
+    .tool { border: 1px solid var(--rule); background: var(--paper-light); padding: 1.1rem 1.2rem; }
+    .tool .tab { display: inline-block; font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-text); border: 1px solid var(--rule); padding: 0.12rem 0.4rem; margin-bottom: 0.55rem; }
+    .tool h3 { margin: 0; font-size: 1.35rem; }
+    .tool p { margin: 0.35rem 0 0; font-size: 0.86rem; color: var(--muted); }
+    .tool strong { color: var(--ink); }
+
+    .persona { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 1.6rem 0; }
+    .persona div { background: var(--paper-light); padding: 0.9rem 1rem; }
+    .persona strong { display: block; font-size: 0.66rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 0.2rem; }
+    .persona span { font-size: 0.84rem; line-height: 1.5; }
+    .clip-card { border: 1px solid var(--rule); background: var(--paper-light); padding: 1.1rem; margin: 1.5rem 0; }
+    .clip-card .label { font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-text); font-weight: 700; }
+    .clip-card p { margin: 0.45rem 0 0; font-size: 0.88rem; }
+    .clip-card .hook { font-family: var(--serif); font-size: 1.35rem; line-height: 1.25; }
+    .clip-card .meta { display: flex; gap: 0.9rem; flex-wrap: wrap; font-size: 0.7rem; color: var(--muted); margin-top: 0.7rem; border-top: 1px solid var(--rule); padding-top: 0.55rem; }
+
+    .compare { width: 100%; border-collapse: collapse; margin: 1.5rem 0 2rem; font-size: 0.88rem; }
+    .compare th, .compare td { text-align: left; vertical-align: top; padding: 0.7rem 0.7rem 0.7rem 0; border-bottom: 1px solid var(--rule); }
+    .compare th { color: var(--gold-text); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; }
+    .compare td:first-child { width: 24%; font-weight: 600; }
+    .compare.aarrr th:nth-child(1), .compare.aarrr td:nth-child(1) { width: 14%; }
+    .compare.aarrr th:nth-child(2), .compare.aarrr td:nth-child(2) { width: 36%; }
+    .compare.aarrr th:nth-child(3), .compare.aarrr td:nth-child(3) { width: 24%; }
+    .compare.aarrr th:nth-child(4), .compare.aarrr td:nth-child(4) { width: 26%; }
+    .compare.scoring th:nth-child(1), .compare.scoring td:nth-child(1) { width: 34%; }
+    .compare.scoring th:nth-child(2), .compare.scoring td:nth-child(2) { width: 14%; }
+    .compare.scoring th:nth-child(3), .compare.scoring td:nth-child(3) { width: 52%; }
+    .compare.mix th:nth-child(1), .compare.mix td:nth-child(1) { width: 20%; }
+    .compare.mix th:nth-child(2), .compare.mix td:nth-child(2) { width: 12%; }
+    .compare.mix th:nth-child(3), .compare.mix td:nth-child(3) { width: 36%; }
+    .compare.mix th:nth-child(4), .compare.mix td:nth-child(4) { width: 18%; }
+    .compare.mix th:nth-child(5), .compare.mix td:nth-child(5) { width: 14%; }
+    .compare.vendors th:nth-child(1), .compare.vendors td:nth-child(1) { width: 22%; }
+    .compare.vendors th:nth-child(2), .compare.vendors td:nth-child(2) { width: 40%; }
+    .compare.vendors th:nth-child(3), .compare.vendors td:nth-child(3) { width: 38%; }
+    .compare.missions th:nth-child(1), .compare.missions td:nth-child(1) { width: 8%; }
+    .compare.missions th:nth-child(2), .compare.missions td:nth-child(2) { width: 44%; }
+    .compare.missions th:nth-child(3), .compare.missions td:nth-child(3) { width: 30%; }
+    .compare.missions th:nth-child(4), .compare.missions td:nth-child(4) { width: 18%; }
+    .compare.deliverables th:nth-child(1), .compare.deliverables td:nth-child(1) { width: 22%; }
+    .compare.deliverables th:nth-child(2), .compare.deliverables td:nth-child(2) { width: 16%; }
+    .compare.deliverables th:nth-child(3), .compare.deliverables td:nth-child(3) { width: 62%; }
+    .table-scroll { overflow-x: auto; margin: 1.5rem 0 2rem; }
+    .table-scroll .compare { margin: 0; min-width: 680px; }
+    .stage-list { border-top: 1px solid var(--rule); margin: 1.5rem 0 2rem; max-width: 74ch; }
+    .stage-list article { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.1rem; padding: 0.85rem 0; border-bottom: 1px solid var(--rule); }
+    .stage-name { font-family: var(--serif); font-size: 1.3rem; line-height: 1.1; color: var(--gold-text); }
+    .stage-list p { margin: 0 0 0.25rem; font-size: 0.86rem; }
+    .stage-list p:last-child { margin: 0; }
+
+    .mix-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.6rem 0 2rem; }
+    .mix-card { border: 1px solid var(--rule); background: var(--paper-light); padding: 0.9rem 1rem; }
+    .mix-card .type { font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-text); font-weight: 700; }
+    .mix-card h4 { margin: 0.25rem 0 0.35rem; font-size: 0.98rem; letter-spacing: 0; text-transform: none; color: var(--ink); }
+    .mix-card p { margin: 0; font-size: 0.84rem; color: var(--muted); }
+    .mix-card .meta { margin-top: 0.45rem; font-size: 0.7rem; color: var(--gold-text); }
+    .swot { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 1.6rem 0; }    .swot div { background: var(--paper-light); padding: 1rem 1.1rem; min-height: 150px; }
+    .swot h4 { margin: 0 0 0.35rem; }
+    .swot p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+    .swot .q { display: block; margin-top: 0.5rem; color: var(--ink); font-size: 0.8rem; }
+
+    .nsm { margin: 1.8rem 0; background: var(--night); color: var(--ivory); padding: 1.6rem; }
+    .nsm .label { color: #d7bf94; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    .nsm .metric { font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; color: #e6d0aa; margin: 0.4rem 0 0.8rem; }
+    .nsm p { color: #cabfad; font-size: 0.9rem; }
+    .nsm .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #3a3329; margin-top: 1rem; }
+    .nsm .grid div { background: #15120e; padding: 0.8rem; }
+    .nsm .grid strong { display: block; color: #d7bf94; font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.2rem; }
+    .nsm .grid span { font-size: 0.82rem; color: #e8dfd0; }
+
+    .formula { display: flex; align-items: center; justify-content: center; gap: 0.7rem; flex-wrap: wrap; background: var(--night); color: var(--ivory); padding: 1.4rem 1rem; margin: 1.6rem 0; font-family: var(--serif); font-size: clamp(1.2rem, 3.2vw, 1.8rem); line-height: 1.2; text-align: center; }
+    .formula b { color: #dfc491; font-weight: 500; }
+    .formula .eq { color: #998f80; font-size: 0.8em; }
+    .ice-example { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 1.2rem 0 1.5rem; max-width: 74ch; }
+    .ice-example div { background: var(--paper-light); padding: 0.8rem 0.9rem; }
+    .ice-example b { display: block; font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-text); }
+    .ice-example span { display: block; font-family: var(--serif); font-size: 1.3rem; margin-top: 0.2rem; }
+
+    .case-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin: 1.6rem 0; }
+    .case { border-top: 3px solid var(--gold); background: var(--paper-light); padding: 1rem 1.1rem; }
+    .case .label { font-size: 0.64rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-text); font-weight: 700; }
+    .case h3 { margin: 0.25rem 0 0.4rem; font-size: 1.35rem; }
+    .case p { font-size: 0.85rem; color: var(--muted); margin: 0; }
+
+    .checklist { list-style: none; margin: 1.4rem 0; padding: 0; }
+    .checklist li { padding: 0.7rem 0 0.7rem 2rem; border-top: 1px solid var(--rule); position: relative; font-size: 0.92rem; }
+    .checklist li:last-child { border-bottom: 1px solid var(--rule); }
+    .checklist li::before { content: "[  ]"; position: absolute; left: 0; font-family: var(--sans); font-size: 0.72rem; color: var(--gold-text); top: 0.85rem; }
+
+    .footer { background: var(--night); color: var(--ivory); padding: 2rem 24px; }
+    .footer-inner { max-width: var(--max); margin: 0 auto; display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; font-size: 0.78rem; color: #b9af9f; }
+    .footer-inner strong { color: #e6d0aa; letter-spacing: 0.1em; }
+    .footer-inner a { color: #e6d0aa; }
+
+    @media (max-width: 980px) {
+      .hero { grid-template-columns: 1fr; gap: 2.2rem; }
+      .hero-note { border-left: 0; border-top: 1px solid #615744; padding: 1.2rem 0 0; max-width: 460px; }
+      .agenda-grid { grid-template-columns: repeat(2, 1fr); }
+      .tool-grid { grid-template-columns: 1fr; }
+      .case-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 700px) {
+      body { font-size: 16px; }
+      .masthead { padding-left: 18px; padding-right: 18px; }
+      .brandline { font-size: 0.64rem; gap: 0.35rem; flex-direction: column; align-items: flex-start; }
+      .hero { padding-top: 3rem; }
+      h1 { font-size: clamp(4rem, 21vw, 6rem); line-height: 0.8; }
+      .page { padding-left: 18px; padding-right: 18px; }
+      .deck-nav-inner { padding: 0 18px; }
+      .section-head { grid-template-columns: 3.2rem 1fr; gap: 0.8rem; }
+      .section-num { font-size: 3rem; }
+      .agenda-grid { grid-template-columns: 1fr; }
+      .agenda-head { display: block; }
+      .agenda-head p { text-align: left; margin-top: 0.6rem; }
+      .three-up { grid-template-columns: 1fr; gap: 1.2rem; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .persona { grid-template-columns: 1fr; }
+      .swot { grid-template-columns: 1fr; }
+      .mix-grid { grid-template-columns: 1fr; }
+      .nsm .grid { grid-template-columns: 1fr; }
+      .compare, .compare tbody, .compare tr, .compare th, .compare td { display: block; }
+      .compare thead { display: none; }
+      .compare tr { padding: 0.7rem 0; border-bottom: 1px solid var(--rule); }
+      .compare td { border: 0; padding: 0.15rem 0; }
+      .compare td:first-child { width: auto; color: var(--gold-text); font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; }
+      .table-scroll .compare, .table-scroll .compare tbody { display: table; }
+      .table-scroll .compare thead { display: table-header-group; }
+      .table-scroll .compare tr { display: table-row; padding: 0; border: 0; }
+      .table-scroll .compare th, .table-scroll .compare td { display: table-cell; padding: 0.55rem 0.6rem 0.55rem 0; }
+      .table-scroll .compare td:first-child { width: auto; color: var(--ink); font-size: 0.84rem; letter-spacing: 0; text-transform: none; }
+      .footer-inner { display: block; }
+      .footer-inner span { display: block; margin-top: 0.6rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+    @media print {
+      body { background: #fff; color: #111; font-size: 10.5pt; }
+      .skip, .deck-nav, .button { display: none !important; }
+      .screen-only, .deck-tag { display: none !important; }
+      .print-only { display: inline !important; }
+      .agenda-grid { grid-template-columns: repeat(3, 1fr); }
+      .three-up { grid-template-columns: repeat(3, 1fr); }
+      .stats { grid-template-columns: repeat(4, 1fr); }
+      .persona { grid-template-columns: 1fr 1fr; }
+      .swot { grid-template-columns: 1fr 1fr; }
+      .mix-grid { grid-template-columns: 1fr 1fr; }
+      .case-grid { grid-template-columns: 1fr 1fr; }
+      .masthead { background: #fff; color: #111; padding: 0; }
+      .brandline { color: #333; border-color: #999; }
+      .brandline strong, .tagline, .kicker { color: #111; }
+      .hero { display: block; padding: 1.2cm 0 0.8cm; }
+      h1 { font-size: 56pt; }
+      .hero-note { display: none; }
+      .page { max-width: none; padding: 0; }
+      .agenda { padding-top: 1cm; break-before: page; page-break-before: always; }
+      .agenda-grid { break-inside: avoid; page-break-inside: avoid; }
+      .agenda-grid a { min-height: 0; padding: 0.7rem 0.9rem; }
+      .deck-section { padding-top: 1.3cm; break-before: page; page-break-before: always; }
+      .deck-section:first-of-type { break-before: auto; page-break-before: auto; }
+      h2, h3, h4 { break-after: avoid; page-break-after: avoid; }
+      p { orphans: 3; widows: 3; }
+      .note, .pullquote, .rule-list li, .three-up div, .figure, .stat, .tool, .persona div, .swot div, .nsm, .formula, .case, .clip-card, .compare tr { break-inside: avoid; page-break-inside: avoid; }
+      .stage-list article, .mix-card { break-inside: avoid; page-break-inside: avoid; }
+      .ice-block { break-before: page; page-break-before: always; }
+      .ice-example { break-inside: avoid; page-break-inside: avoid; }
+      .figure img { max-height: 10cm; width: auto; max-width: 100%; object-fit: contain; }
+      .figure.swile-map img { max-height: 6.6cm; }
+      .pullquote, .nsm, .formula { background: #111 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .table-scroll { overflow: visible; }
+      .table-scroll .compare { min-width: 0; width: 100%; font-size: 8pt; table-layout: fixed; }
+      .table-scroll .compare th, .table-scroll .compare td { padding: 4pt 5pt 4pt 0; overflow-wrap: break-word; }
+      a { color: #111; }
+      .footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the course</a>
+
+<header class="masthead">
+  <div class="mast-inner">
+    <div class="brandline"><span><strong>MAATER</strong> · ARENA Digital</span><span><span class="screen-only">Deck format · M2 IBM · Working version 2</span><span class="print-only">Coursebook · M2 IBM · Fall 2026</span></span></div>
+    <div class="hero">
+      <div>
+        <p class="kicker">Digital Marketing <span class="deck-tag">Deck format</span></p>
+        <h1 aria-label="Attention to action."><span>Attention</span><span>to action.</span></h1>
+        <p class="tagline">Six moves, one shared workbook.</p>
+      </div>
+      <div class="hero-note">
+        <p>This is the deck-format version of the course. Same content, new order: agenda, framework, tools, cases, missions, deliverables.</p>
+        <a class="button" href="team-kit.zip" download>Download team kit <span>ZIP</span></a>
+        <p class="small">Working version for review. The detailed coursebook remains at the course address.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="deck-nav" aria-label="Course agenda">
+  <div class="deck-nav-inner">
+    <a href="#agenda"><span class="num">00</span>Agenda</a>
+    <a href="#introduction"><span class="num">01</span>Introduction</a>
+    <a href="#framework"><span class="num">02</span>Framework</a>
+    <a href="#tools"><span class="num">03</span>Tools</a>
+    <a href="#cases"><span class="num">04</span>Cases</a>
+    <a href="#missions"><span class="num">05</span>Missions</a>
+    <a href="#deliverables"><span class="num">06</span>Deliverables</a>
+  </div>
+</nav>
+
+<main class="page" id="main">
+  <section class="agenda" id="agenda">
+    <div class="agenda-head">
+      <h2>Agenda</h2>
+      <p>The deck rhythm: one idea, one tool, one case, one output. Each block feeds the team workbook.</p>
+    </div>
+    <div class="agenda-grid">
+      <a href="#introduction"><span class="num">01</span><strong>Introduction</strong><span>Attention, content and the question the course answers.</span></a>
+      <a href="#framework"><span class="num">02</span><strong>Framework</strong><span>AARRR read through content, from reach to referral.</span></a>
+      <a href="#tools"><span class="num">03</span><strong>Tools</strong><span>Persona, benchmark, SWOT, NSM, mix, sourcing, ICE.</span></a>
+      <a href="#cases"><span class="num">04</span><strong>Cases</strong><span>Swile touchpoints, the clipping market, personal branding.</span></a>
+      <a href="#missions"><span class="num">05</span><strong>Missions</strong><span>The team challenge, step by step, with peer rituals.</span></a>
+      <a href="#deliverables"><span class="num">06</span><strong>Deliverables</strong><span>SWOT, PERSONA, NSM, ICE, MARKETING MIX, and the rest.</span></a>
+    </div>
+  </section>
+
+  <section class="deck-section" id="introduction">
+    <div class="section-head">
+      <div class="section-num">01</div>
+      <div><p class="section-label">Introduction</p><h2>A brand cannot buy attention forever.</h2></div>
+    </div>
+    <p class="lead">Every generation found a new way to buy, borrow or organise attention. Your team must understand how attention moves, choose a real brand, and turn one useful idea into a clear recommendation.</p>
+
+    <div class="three-up">
+      <div><strong>Rented</strong><p>You buy media or promotion. The audience belongs to someone else and disappears when the budget stops.</p></div>
+      <div><strong>Borrowed</strong><p>A creator, a customer, a partner or a clipper brings your message to people who already follow them.</p></div>
+      <div><strong>Owned</strong><p>Your content, community, newsletter or product. It costs time and consistency, and it compounds.</p></div>
+    </div>
+
+    <div class="pullquote">Attention can be <strong>rented</strong>, <strong>borrowed</strong> or <strong>owned</strong>.</div>
+
+    <h3>Who made the content?</h3>
+    <p>The same video can be a brand film, a paid creator post, a genuine recommendation or a clipped moment. Ask four questions: who made it, who chose the message, what it proves, and what rights apply.</p>
+    <p><strong>UGC</strong> is made by users. A brand film is not UGC, even when it looks casual. A paid creator post is commissioned content. <strong>Clipping</strong> takes moments from existing long-form material and pays by verified views. The origin changes what the content can prove.</p>
+
+    <div class="figure">
+      <svg viewBox="0 0 760 250" role="img" aria-label="Clipping loop: source content is cut by clippers, published on TikTok, Reels and Shorts, measured in views, then paid from a fixed budget." style="width:100%;height:auto;display:block;background:#0b0b0b">
+        <rect width="760" height="250" fill="#0b0b0b"/>
+        <g font-family="Inter, Arial, sans-serif" fill="#f5f0e7">
+          <text x="34" y="42" font-size="11" letter-spacing="2" fill="#b08d57">THE CLIPPING LOOP</text>
+          <g><rect x="30" y="72" width="150" height="86" fill="none" stroke="#615744"/><text x="44" y="98" font-size="12" fill="#b08d57">01 · SOURCE</text><text x="44" y="120" font-size="14">Long video,</text><text x="44" y="138" font-size="14">podcast or live</text></g>
+          <path d="M186 115 H226" stroke="#b08d57" stroke-width="1.5"/><path d="M220 109 L228 115 L220 121" fill="none" stroke="#b08d57" stroke-width="1.5"/>
+          <g><rect x="232" y="72" width="150" height="86" fill="none" stroke="#615744"/><text x="246" y="98" font-size="12" fill="#b08d57">02 · CUT</text><text x="246" y="120" font-size="14">Clippers make</text><text x="246" y="138" font-size="14">vertical clips</text></g>
+          <path d="M388 115 H428" stroke="#b08d57" stroke-width="1.5"/><path d="M422 109 L430 115 L422 121" fill="none" stroke="#b08d57" stroke-width="1.5"/>
+          <g><rect x="434" y="72" width="150" height="86" fill="none" stroke="#615744"/><text x="448" y="98" font-size="12" fill="#b08d57">03 · DISTRIBUTE</text><text x="448" y="120" font-size="14">TikTok, Reels,</text><text x="448" y="138" font-size="14">Shorts accounts</text></g>
+          <path d="M590 115 H630" stroke="#b08d57" stroke-width="1.5"/><path d="M624 109 L632 115 L624 121" fill="none" stroke="#b08d57" stroke-width="1.5"/>
+          <g><rect x="636" y="72" width="96" height="86" fill="none" stroke="#615744"/><text x="648" y="98" font-size="12" fill="#b08d57">04 · PAY</text><text x="648" y="120" font-size="14">Verified</text><text x="648" y="138" font-size="14">views</text></g>
+          <path d="M684 164 V196 H105 V164" fill="none" stroke="#b08d57" stroke-width="1" stroke-dasharray="4 4"/>
+          <text x="300" y="216" font-size="12" fill="#b08d57">FIXED BUDGET, SHARED BY VIEWS</text>
+          <text x="300" y="236" font-size="11" fill="#998f80">The brand pays once. More views mean a lower cost per view.</text>
+        </g>
+      </svg>
+      <figcaption>One source, many accounts, one budget. Clipping shifts distribution and part of the creative work to independent clippers.</figcaption>
+    </div>
+
+    <div class="note">
+      <p><strong>Demo in class, no graded exercise.</strong> The instructor will show a public AI answer and the sources it selects. The reflex to keep: clear public evidence is easier to find, quote and trust.</p>
+    </div>
+
+    <h3>What you will be able to do</h3>
+    <ul class="rule-list">
+      <li><span class="index">01</span><div><strong>Read attention</strong><span>Tell rented, borrowed and owned attention apart, and choose the right form for a budget.</span></div></li>
+      <li><span class="index">02</span><div><strong>Read content</strong><span>Tell brand content, UGC, creator content and clipping apart, and see what each one proves.</span></div></li>
+      <li><span class="index">03</span><div><strong>Choose a person</strong><span>Build a persona from interviews and public sources, with evidence labels.</span></div></li>
+      <li><span class="index">04</span><div><strong>Source a market</strong><span>Compare clipping vendors on model, price, verification and rights.</span></div></li>
+      <li><span class="index">05</span><div><strong>Defend a choice</strong><span>Use a benchmark, a SWOT, an NSM and ICE to make the decision visible.</span></div></li>
+    </ul>
+  </section>
+
+  <section class="deck-section" id="framework">
+    <div class="section-head">
+      <div class="section-num">02</div>
+      <div><p class="section-label">Framework</p><h2>From attention to action.</h2></div>
+    </div>
+    <p class="lead">AARRR is a growth frame. Read through content, it becomes a map of what each piece of work must produce.</p>
+
+    <div class="stage-list">
+      <article><div class="stage-name">Acquisition</div><div><p><strong>What it means:</strong> earn or buy the first attention. A clip, a search result, a creator, an OOH campaign.</p><p><strong>Measure and prove:</strong> reach, views, search volume, traffic. A new person saw the brand and can recall the promise.</p></div></article>
+      <article><div class="stage-name">Activation</div><div><p><strong>What it means:</strong> the first meaningful action. Follow, save, download, sign up, attend.</p><p><strong>Measure and prove:</strong> conversion rate, cost per action, time to value. The promise was clear enough to act on.</p></div></article>
+      <article><div class="stage-name">Retention</div><div><p><strong>What it means:</strong> the reason to come back. A series, a community, a useful tool.</p><p><strong>Measure and prove:</strong> return rate, churn, repeat use. The value is real beyond the first hook.</p></div></article>
+      <article><div class="stage-name">Revenue</div><div><p><strong>What it means:</strong> the action that pays. Lead, sale, pipeline, renewal.</p><p><strong>Measure and prove:</strong> leads, revenue, CAC, payback. The attention turned into economic value.</p></div></article>
+      <article><div class="stage-name">Referral</div><div><p><strong>What it means:</strong> people share, recommend or create with the brand.</p><p><strong>Measure and prove:</strong> shares, UGC, NPS, referral revenue. The promise is worth repeating.</p></div></article>
+    </div>
+
+    <h3>The persona is not a stage</h3>
+    <p>The persona moves through the stages. The same person can be a cold viewer on TikTok, a warm reader on LinkedIn and a decision maker in a meeting. A touchpoint is a moment in that movement, not a channel in a list.</p>
+
+    <div class="pullquote">Attention is the entry. <strong>Proof</strong> is the conversion.</div>
+
+    <h3>The course in one line</h3>
+    <p><strong>Attention → Persona → Proof → Action → Learning.</strong> Every tool in the next section serves one of these five words. If a tool does not change a decision, it is decoration.</p>
+  </section>
+
+  <section class="deck-section" id="tools">
+    <div class="section-head">
+      <div class="section-num">03</div>
+      <div><p class="section-label">Tools</p><h2>Seven tools, seven outputs.</h2></div>
+    </div>
+    <p class="lead">Each tool lives in the workbook. Each one produces something a client can read, challenge or use.</p>
+
+    <div class="tool-grid">
+      <div class="tool"><span class="tab">PERSONA</span><h3>Persona canvas</h3><p><strong>Output:</strong> one decision maker, with facts, claims and hypotheses separated. <strong>Use:</strong> before any message.</p></div>
+      <div class="tool"><span class="tab">BENCHMARK</span><h3>Benchmark and scoring</h3><p><strong>Output:</strong> a shortlist ranked on criteria you can defend. <strong>Use:</strong> to choose a mechanism, not to copy a campaign.</p></div>
+      <div class="tool"><span class="tab">BENCHMARK</span><h3>SWOT synthesis</h3><p><strong>Output:</strong> four quadrants and one strategic implication. <strong>Use:</strong> to turn evidence into a position.</p></div>
+      <div class="tool"><span class="tab">NSM_MIX</span><h3>North Star Metric</h3><p><strong>Output:</strong> one metric that captures value, with a target and a guardrail. <strong>Use:</strong> to align the team.</p></div>
+      <div class="tool"><span class="tab">NSM_MIX</span><h3>Marketing mix</h3><p><strong>Output:</strong> six touchpoints, six proofs, six owners. <strong>Use:</strong> to decide where the promise is tested.</p></div>
+      <div class="tool"><span class="tab">CLIPPING</span><h3>Clipping sourcing</h3><p><strong>Output:</strong> five vendors compared on model, price and verification. <strong>Use:</strong> before recommending a 5,000€ test.</p></div>
+      <div class="tool"><span class="tab">STRATEGY</span><h3>ICE</h3><p><strong>Output:</strong> three actions scored on Impact, Confidence and Ease. <strong>Use:</strong> to choose what to do next.</p></div>
+      <div class="tool"><span class="tab">PITCH</span><h3>Pitch</h3><p><strong>Output:</strong> a ten-minute defense with sources, choices, limits and next checks.</p></div>
+    </div>
+
+    <h3>Persona: who decides?</h3>
+    <p>A persona is not a demographic. It is a working model of one person's decision: what they are trying to do, what they already believe, what they fear and what proof they need.</p>
+    <div class="persona">
+      <div><strong>Role and context</strong><span>Job, week, pressure, constraint.</span></div>
+      <div><strong>Job to be done</strong><span>What they are trying to accomplish, in their words.</span></div>
+      <div><strong>Current belief</strong><span>What they already think about the problem.</span></div>
+      <div><strong>Pains and risks</strong><span>What could go wrong if they choose you.</span></div>
+      <div><strong>Information sources</strong><span>Who they read, follow, ask and trust.</span></div>
+      <div><strong>Objections</strong><span>What they say before they say yes.</span></div>
+      <div><strong>Decision power</strong><span>Decide, recommend, block or pay.</span></div>
+      <div><strong>Proof they need</strong><span>What makes the decision defensible.</span></div>
+    </div>
+    <div class="clip-card">
+      <span class="label">Worked example · fictional composite</span>
+      <p class="hook">Claire, 41, programme director of an MSc in a business school.</p>
+      <p>She manages six programmes and answers to a dean. Rankings, placement and accreditation are her scoreboard. She reads LinkedIn, the school press and peer WhatsApp groups. She does not trust vendor claims about "AI readiness". She needs a small pilot with a clear measure, a named owner and a reference from a comparable school. She can recommend a supplier, but the dean signs.</p>
+      <div class="meta"><span>Job: protect the programme's reputation</span><span>Risk: a visible failure before accreditation</span><span>Proof: a peer reference and a pilot metric</span></div>
+    </div>
+    <p><strong>Label every field:</strong> F for a verified fact, C for a claim, H for a hypothesis. A persona built only from H is a stereotype with a name.</p>
+
+    <h3>Benchmark and scoring: what travels?</h3>
+    <p>Choose examples from any sector. For each one, record the mechanism, the conditions, the evidence and the limit. Then score the shortlist on criteria that belong to your team. Mix quantitative criteria with qualitative ones, set weights that total 100, score from 1 to 5, and test whether a small change in weights reverses the ranking.</p>
+    <div class="table-scroll">
+      <table class="compare scoring">
+        <thead><tr><th>Criterion</th><th>Example weight</th><th>What it measures</th></tr></thead>
+        <tbody>
+          <tr><td>Audience overlap<br><small>Quantitative</small></td><td>25%</td><td>How much of the observed audience is your persona</td></tr>
+          <tr><td>Mechanism fit<br><small>Qualitative</small></td><td>25%</td><td>Does the mechanism answer the tension?</td></tr>
+          <tr><td>Evidence quality<br><small>Qualitative</small></td><td>20%</td><td>Is the claim sourced, observed or asserted?</td></tr>
+          <tr><td>Transferability<br><small>Qualitative</small></td><td>15%</td><td>Can you meet the conditions without copying?</td></tr>
+          <tr><td>Cost and feasibility<br><small>Quantitative</small></td><td>10%</td><td>Budget, rights, time and skills</td></tr>
+          <tr><td>Brand safety<br><small>Qualitative</small></td><td>5%</td><td>Reputational risk and control</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>SWOT: turn evidence into a position</h3>
+    <p>A SWOT is not a list of adjectives. Strengths and weaknesses are about the brand. Opportunities and threats are about the market. Every line carries a source or a label.</p>
+    <div class="swot">
+      <div><h4>Strengths</h4><p>What the brand can prove today.<span class="q">What do we do better than the alternatives?</span></p></div>
+      <div><h4>Weaknesses</h4><p>What the brand cannot prove yet.<span class="q">What would make the promise fail?</span></p></div>
+      <div><h4>Opportunities</h4><p>What the market makes possible.<span class="q">Which moment or platform is underused?</span></p></div>
+      <div><h4>Threats</h4><p>What the market makes risky.<span class="q">What could remove the advantage?</span></p></div>
+    </div>
+    <p><strong>One strategic implication:</strong> the sentence that says what the SWOT changes in the plan. If the SWOT does not change a choice, it is a decoration.</p>
+
+    <h3>NSM: one metric that captures value</h3>
+    <p>The North Star Metric is the single metric that best captures the value the product delivers to the persona. It is a leading indicator of revenue, not a vanity number. Choose one, define it, give it a target and a guardrail.</p>
+    <div class="nsm">
+      <span class="label">Worked example · fictional programme</span>
+      <p class="metric">Weekly active learners who complete one lesson</p>
+      <p>Value is a learner finishing something useful, not a click or a registration. The metric counts completed lessons per active learner each week.</p>
+      <div class="grid">
+        <div><strong>Formula</strong><span>Learners with one completed lesson / weekly active learners</span></div>
+        <div><strong>Target</strong><span>35% by week six, measured in the pilot</span></div>
+        <div><strong>Guardrail</strong><span>Support tickets and drop-out after week one must not rise</span></div>
+      </div>
+    </div>
+    <p><strong>Common mistake:</strong> choosing a metric that only grows because the team posts more. A good NSM moves when the persona gets value, not when the team gets busy.</p>
+
+    <h3>Marketing mix: six touchpoints, six proofs</h3>
+    <p>A touchpoint is a moment where the persona meets the promise and decides whether to believe it. The mix is not a list of channels. Each touchpoint must give a proof, serve a stage and have an owner.</p>
+
+    <figure class="figure swile-map">
+      <a href="assets/swile-touchpoints.png" target="_blank" rel="noopener"><img src="assets/swile-touchpoints.png" alt="Instructor slide showing Swile touchpoints: an event stand, a BFM Business interview, a Crédit du Nord partnership, the Swile LinkedIn page, international press, an OOH campaign, a lead magnet and a TikTok creator, plus a 200-person sales team."></a>
+      <figcaption>The Swile touchpoint map used in class. <a href="assets/swile-touchpoints.png" target="_blank" rel="noopener">Open full size</a>.<span class="source">Source: instructor's course deck, Stratégie de marque M1 MSC, 2025-2026. The examples are the instructor's selection, not a campaign audit.</span></figcaption>
+    </figure>
+
+    <div class="mix-grid">
+      <div class="mix-card"><span class="type">Physical</span><h4>Event stand</h4><p>The offer exists and people show up.</p><div class="meta">Acquisition · Events</div></div>
+      <div class="mix-card"><span class="type">Earned</span><h4>TV interview</h4><p>The brand is credible enough for media.</p><div class="meta">Acquisition · PR</div></div>
+      <div class="mix-card"><span class="type">Borrowed</span><h4>Bank partnership</h4><p>A serious institution trusts the offer.</p><div class="meta">Activation · Partnerships</div></div>
+      <div class="mix-card"><span class="type">Owned</span><h4>LinkedIn page</h4><p>Peers pay attention.</p><div class="meta">Activation · Social</div></div>
+      <div class="mix-card"><span class="type">Owned</span><h4>Lead magnet</h4><p>The brand is useful before the sale.</p><div class="meta">Activation · Content</div></div>
+      <div class="mix-card"><span class="type">Paid</span><h4>OOH</h4><p>The product truth is public.</p><div class="meta">Acquisition · Media</div></div>
+      <div class="mix-card"><span class="type">Borrowed</span><h4>Creator</h4><p>A trusted voice shows the product in use.</p><div class="meta">Acquisition · Influence</div></div>
+      <div class="mix-card"><span class="type">Human</span><h4>Sales team</h4><p>Someone answers objections and signs.</p><div class="meta">Revenue · Sales</div></div>
+    </div>
+    <div class="note"><p><strong>Mix test:</strong> for each touchpoint, write the proof and the moment. If you cannot, it is a channel, not a touchpoint. If two touchpoints give the same proof, one of them is probably noise.</p></div>
+
+    <h3>Clipping sourcing: compare the market</h3>
+    <p>Clipping agencies, marketplaces and in-house programmes sell distribution, but the models differ. Compare at least three French vendors, two European or global players and one marketplace.</p>
+    <div class="stats">
+      <div class="stat"><b>1,000€</b><span>Messager's declared entry budget for one million views</span></div>
+      <div class="stat"><b>1.4 to 2.8€</b><span>GoGoClipper's declared price per 1,000 verified views</span></div>
+      <div class="stat"><b>80%</b><span>Share of a clip.farm budget paid to clippers</span></div>
+      <div class="stat"><b>$300</b><span>Minimum campaign budget on clip.farm</span></div>
+    </div>
+    <p>These are public entry prices, checked on 18 November 2026, not quotes. A lower headline rate is not cheaper if the platform fee, the review or the management sits outside it.</p>
+
+    <div class="figure">
+      <a href="assets/virality-pricing.png" target="_blank" rel="noopener"><img src="assets/virality-pricing.png" alt="Virality pricing page showing three packs: 3,000 euros for one million guaranteed views, 8,700 euros for three million views, and a custom plan."></a>
+      <figcaption>Guaranteed views in packs. The CPM is the budget divided by the guaranteed views. <a href="assets/virality-pricing.png" target="_blank" rel="noopener">Open full size</a>.<span class="source">Source: <a href="https://www.viralclips.fr/tarifs" target="_blank" rel="noopener">viralclips.fr/tarifs</a>, 18 November 2026.</span></figcaption>
+    </div>
+
+    <div class="figure">
+      <a href="assets/clipfarm-cpm.png" target="_blank" rel="noopener"><img src="assets/clipfarm-cpm.png" alt="clip.farm simulator showing the cost per thousand views falling as a fixed budget produces more views."></a>
+      <figcaption>Fixed budget, market-produced views. The cost per view falls when a clip travels. <a href="assets/clipfarm-cpm.png" target="_blank" rel="noopener">Open full size</a>.<span class="source">Source: <a href="https://clip.farm/" target="_blank" rel="noopener">clip.farm</a>, 18 November 2026.</span></figcaption>
+    </div>
+
+    <div class="table-scroll">
+      <table class="compare vendors">
+        <thead><tr><th>Vendor</th><th>Model and public entry point</th><th>What to check</th></tr></thead>
+        <tbody>
+          <tr><td>Virality<br><small>Paris, France</small></td><td>Guaranteed CPM<br>3,000€ HT for 1M views; 8,700€ HT for 3M</td><td>What counts as a view, and what happens if the target is missed.</td></tr>
+          <tr><td>Nothing (NTHG)<br><small>Paris, France</small></td><td>Per post with guarantee<br>From 1,000€</td><td>Number of posts, guarantee and validation rules.</td></tr>
+          <tr><td>GoGoClipper<br><small>France</small></td><td>Verified CPM<br>From 1,000€ HT; 1.40 to 2.80€ per 1,000</td><td>How rejected posts are excluded and views verified.</td></tr>
+          <tr><td>Messager<br><small>France</small></td><td>Verified views<br>1,000€ for 1M views minimum</td><td>Minimum spend, platform mix and reporting.</td></tr>
+          <tr><td>clip.farm<br><small>Belgium, EU</small></td><td>Fixed marketplace<br>From $300; 80% to clippers</td><td>10,000 view threshold and 48-hour review.</td></tr>
+          <tr><td>Whop, Vyro<br><small>United States</small></td><td>Marketplace<br>Campaign by campaign</td><td>Who funds the bounty, who validates the submissions.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ice-block">
+      <h3>ICE: choose what to do next</h3>
+      <p>Score each action from 1 to 10 on Impact, Confidence and Ease. Ease 10 means very easy. A higher score means a higher priority.</p>
+      <div class="formula"><b>Impact</b> <span class="eq">×</span> <b>Confidence</b> <span class="eq">×</span> <b>Ease</b> <span class="eq">=</span> <b>ICE</b></div>
+      <div class="ice-example">
+        <div><b>Action A</b><span>6 × 5 × 4 = 120</span></div>
+        <div><b>Action B</b><span>8 × 3 × 5 = 120</span></div>
+        <div><b>Action C</b><span>7 × 6 × 2 = 84</span></div>
+      </div>
+      <p>A and B tie. The score does not decide between them. Check the cost, the rights and the quality of the evidence before you choose. A high score does not replace a check on cost, rights or client approval.</p>
+    </div>
+  </section>
+
+  <section class="deck-section" id="cases">
+    <div class="section-head">
+      <div class="section-num">04</div>
+      <div><p class="section-label">Cases</p><h2>What the market already proves.</h2></div>
+    </div>
+    <p class="lead">Three cases, three lessons: a touchpoint system, a distribution market and a personal content engine.</p>
+
+    <h3>Case 1. Swile: a touchpoint system</h3>
+    <p>Swile sells employee benefits to HR teams and a payment card to employees. The touchpoint map in the tool section does not choose one channel. It builds a system of proofs.</p>
+    <div class="case-grid">
+      <div class="case"><span class="label">Public proof</span><h3>TV and press</h3><p>A BFM Business interview and international press give credibility that a social post cannot buy.</p></div>
+      <div class="case"><span class="label">Partner proof</span><h3>Crédit du Nord</h3><p>A bank partnership says the offer is serious enough for a regulated institution to associate its name with it.</p></div>
+      <div class="case"><span class="label">Product proof</span><h3>OOH</h3><p>"La carte la plus inutile du moment" admitted the card was useless while restaurants were closed. The honesty made the product truth memorable.</p></div>
+      <div class="case"><span class="label">Human proof</span><h3>200 sales</h3><p>At some point, a person calls, answers objections and signs. The sales team is a touchpoint, not a separate world.</p></div>
+    </div>
+    <p><strong>Lesson:</strong> do not ask which channel. Ask which proof is missing, at which moment, for which persona.</p>
+
+    <h3>Case 2. Clipping: a distribution market</h3>
+    <p>Clipping is now a market with agencies, marketplaces and in-house programmes. The four models are guaranteed CPM, verified CPM, per post with a guarantee, and a fixed marketplace. The price is not the only difference. The risk, the verification and the rights are.</p>
+    <p><strong>Lesson:</strong> compare vendors on the same scope. A marketplace rate paid to clippers is not an agency price. A guaranteed CPM is not a verified CPM.</p>
+
+    <h3>Case 3. Personal branding: a content engine</h3>
+    <p>Agence Personnelle (prsnl.io) sells personal branding as a monthly subscription: three hours of filming, 4 to 20 videos, five networks. The interesting part is the interview bank. Each question produces a standalone answer with a claim, a story or a number.</p>
+    <figure class="figure">
+      <a href="assets/prsnl-pricing.png" target="_blank" rel="noopener"><img src="assets/prsnl-pricing.png" alt="Agence Personnelle pricing: Presence at 1,000 euros per month for four videos, Emergence at 2,500 euros for ten videos, Acceleration at 5,000 euros for twenty videos."></a>
+      <figcaption>Three monthly packages, including filming, production and community management. <a href="assets/prsnl-pricing.png" target="_blank" rel="noopener">Open full size</a>.<span class="source">Public prices, VAT excluded. Source: <a href="https://www.prsnl.io/" target="_blank" rel="noopener">prsnl.io</a>, 18 November 2026. Company claims, not audited.</span></figcaption>
+    </figure>
+    <div class="clip-card">
+      <span class="label">The interview engine · six questions</span>
+      <p><strong>Contrarian:</strong> what does almost everyone in your field get wrong? <strong>Number:</strong> what number do you track that clients ignore? <strong>Mistake:</strong> what expensive mistake taught you the most? <strong>Shift:</strong> what did you believe five years ago that you no longer believe? <strong>Method:</strong> what is your first step? <strong>Stake:</strong> what happens to a client who ignores this for a year?</p>
+      <div class="meta"><span>One answer → one clip</span><span>Hook, proof, payoff, CTA</span><span>Three hours → a month of posts</span></div>
+    </div>
+    <p><strong>Lesson:</strong> a personal brand is not a logo. It is a repeatable point of view, a filming method and a distribution rhythm.</p>
+  </section>
+
+  <section class="deck-section" id="missions">
+    <div class="section-head">
+      <div class="section-num">05</div>
+      <div><p class="section-label">Missions</p><h2>Your team challenge.</h2></div>
+    </div>
+    <p class="lead">Choose a real brand you can observe. Act as a small agency. Find a useful insight, source the market and turn it into a concrete content idea.</p>
+
+    <div class="table-scroll">
+      <table class="compare missions">
+        <thead><tr><th>Step</th><th>Mission</th><th>Output</th><th>Tab</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Build the persona from two interviews and three public sources. Label F, C, H.</td><td>One decision maker and one positioning sentence</td><td>PERSONA</td></tr>
+          <tr><td>2</td><td>Benchmark three examples. Run the transfer test.</td><td>Mechanism, conditions, evidence, limit</td><td>BENCHMARK</td></tr>
+          <tr><td>3</td><td>Score the shortlist with your own criteria and weights.</td><td>Weighted ranking and sensitivity note</td><td>BENCHMARK</td></tr>
+          <tr><td>4</td><td>Build the SWOT and write the strategic implication.</td><td>Four quadrants and one sentence</td><td>BENCHMARK</td></tr>
+          <tr><td>5</td><td>Source the clipping market: 3 French, 2 EU or global, 1 marketplace.</td><td>Five vendors and a 5,000€ recommendation</td><td>CLIPPING</td></tr>
+          <tr><td>6</td><td>Choose the NSM and the six touchpoints.</td><td>One metric, one guardrail, six proofs</td><td>NSM_MIX</td></tr>
+          <tr><td>7</td><td>Write the strategy and the content concept.</td><td>Persona, tension, promise, proof, action</td><td>STRATEGY</td></tr>
+          <tr><td>8</td><td>Score three actions with ICE.</td><td>Priorities with owners and checks</td><td>STRATEGY</td></tr>
+          <tr><td>9</td><td>Make the asset and prepare the pitch.</td><td>First three seconds, storyboard or phone test</td><td>PITCH</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Peer learning is part of the method</h3>
+    <ul class="rule-list">
+      <li><span class="index">01</span><div><strong>Pair interviews</strong><span>Interview a partner about a real purchase decision, then write one persona together.</span></div></li>
+      <li><span class="index">02</span><div><strong>Benchmark triads</strong><span>One presents, one challenges the evidence, one keeps time. Rotate for each example.</span></div></li>
+      <li><span class="index">03</span><div><strong>Cross-team review</strong><span>Review another team's CLIPPING tab with the vendor scorecard: two strengths, two gaps.</span></div></li>
+      <li><span class="index">04</span><div><strong>Calibration</strong><span>Two teams score the same three vendors, compare the scores and explain the gap.</span></div></li>
+    </ul>
+
+    <div class="note"><p><strong>The 5,000€ test:</strong> recommend one vendor for a 5,000€ test. Justify the model, the expected views and the first risk to verify before signing. A recommendation without a risk is a sales pitch.</p></div>
+  </section>
+
+  <section class="deck-section" id="deliverables">
+    <div class="section-head">
+      <div class="section-num">06</div>
+      <div><p class="section-label">Deliverables</p><h2>Five documents, one workbook.</h2></div>
+    </div>
+    <p class="lead">The deck's five deliverables are SWOT, PERSONA, NSM, ICE and MARKETING MIX. The team adds the benchmark, the clipping sourcing, the asset and the pitch.</p>
+
+    <div class="table-scroll">
+      <table class="compare deliverables">
+        <thead><tr><th>Deliverable</th><th>Tab</th><th>What good looks like</th></tr></thead>
+        <tbody>
+          <tr><td>SWOT</td><td>BENCHMARK</td><td>Four quadrants, every line labeled F, C or H, and one strategic implication.</td></tr>
+          <tr><td>PERSONA</td><td>PERSONA</td><td>Two interviews, three sources, eight fields, one positioning sentence.</td></tr>
+          <tr><td>NSM</td><td>NSM_MIX</td><td>One metric, a formula, a target, a window, a data source and a guardrail.</td></tr>
+          <tr><td>ICE</td><td>STRATEGY</td><td>Three actions, scores from 1 to 10, owners and checks.</td></tr>
+          <tr><td>MARKETING MIX</td><td>NSM_MIX</td><td>Six touchpoints, six proofs, six owners, one missing proof named.</td></tr>
+          <tr><td>Benchmark</td><td>BENCHMARK</td><td>Three examples, transfer test and a weighted ranking that survives a sensitivity test.</td></tr>
+          <tr><td>Clipping sourcing</td><td>CLIPPING</td><td>Five vendors, two models compared, one 5,000€ recommendation.</td></tr>
+          <tr><td>Asset</td><td>PITCH</td><td>A clip concept or phone test with the first three seconds written out.</td></tr>
+          <tr><td>Pitch</td><td>PITCH</td><td>Ten minutes, sources, choices, limits, next checks.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Final check</h3>
+    <ul class="checklist">
+      <li>Every claim has a source or is labelled as a hypothesis.</li>
+      <li>The persona is a person, not a segment.</li>
+      <li>The benchmark says what does not transfer.</li>
+      <li>The ranking survives a small change in weights.</li>
+      <li>The SWOT changes a decision.</li>
+      <li>The NSM measures value, not activity.</li>
+      <li>Each touchpoint gives a proof and has an owner.</li>
+      <li>The clipping comparison is like-for-like.</li>
+      <li>The first three seconds are written out.</li>
+      <li>The asset can be understood without the team in the room.</li>
+    </ul>
+
+    <div class="workbook-box" style="margin-top:2.4rem;padding:1.8rem;background:#0b0b0b;color:#f5f0e7">
+      <p style="margin:0 0 0.4rem;color:#d7bf94;font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase">Team file</p>
+      <h2 style="color:#f5f0e7;margin:0 0 0.6rem;font-size:clamp(1.9rem,4vw,2.8rem)">One workbook. One shared copy.</h2>
+      <p style="color:#cabfad;font-size:0.92rem">Download the kit, unzip it, put the workbook in the team drive and share edit access. The workbook now has seven tabs: START, PERSONA, BENCHMARK, CLIPPING, STRATEGY, NSM_MIX and PITCH.</p>
+      <a class="button" href="team-kit.zip" download style="background:#f5f0e7;border-color:#f5f0e7">Download team kit <span>ZIP</span></a>
+    </div>
+
+    <p style="margin-top:1.4rem"><small>Company sources show what a company states. They do not by themselves establish customer perception or results. Prices change. Check the vendor page and the date before quoting a figure. The detailed coursebook remains the reference for the full text.</small></p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span><strong>MAATER</strong> · ARENA Digital · Digital Marketing · M2 IBM</span>
+    <span>Deck format · working version 2 · <a href="index.html">Detailed coursebook</a></span>
+  </div>
+</footer>
+</body>
+</html>

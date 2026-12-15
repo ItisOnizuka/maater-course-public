@@ -1,0 +1,77 @@
+MAATER | DIGITAL MARKETING M2 IBM
+TEAM KIT | START HERE
+
+WHAT IS IN THIS KIT
+- MAATER_Team_Workbook.xlsx: the only place where your team writes its work.
+- MAATER_Coursebook.pdf: the course text for offline reading.
+- TEAM_GUIDE.md: sharing rules, course links and a prompt for your own AI.
+- This file.
+
+STEP 1. MAKE ONE SHARED FILE
+1. Download and unzip this kit on a computer.
+2. One team member uploads MAATER_Team_Workbook.xlsx to the team folder in OneDrive, SharePoint or Google Drive.
+3. That person shares the same file with edit access for every team member.
+4. Do not create one workbook per person. Use one file so everybody sees the same answers.
+
+With Google Drive, upload the .xlsx file, open it with Google Sheets and share it. Check the ICE formula after conversion.
+
+STEP 2. READ THE COURSE, THEN WORK
+The coursebook is for reading. The workbook is for your team work. There is no form to complete on the course website.
+
+Complete the workbook in this order:
+1. START: team names, brand and rules.
+2. PERSONA: one decision maker, built from two interviews and three public sources. Label every field F, C or H.
+3. BENCHMARK: three useful examples from any sector, with sources, the transfer test, the weighted scoring and the SWOT.
+4. CLIPPING: three French vendors, two European or global players and one marketplace. Compare the model, the price, the verification and the rights.
+5. STRATEGY: persona, tension, promise, proof, one content concept and the ICE priorities.
+6. NSM_MIX: one North Star Metric, the AARRR map and six touchpoints with their proofs.
+7. PITCH: preparation for the presentation and questions.
+
+PERSONA METHOD
+A persona is not a demographic. Work in pairs: interview a partner about a real purchase decision, even for ten minutes. Add three public sources. Label each field:
+- F: a fact you verified.
+- C: a claim someone made.
+- H: a hypothesis that still needs testing.
+
+Write one sentence: We will reach [persona] with [format] because they believe [belief] and need [proof].
+
+BENCHMARK SCORING
+Choose five to seven criteria that belong to your team. Mix quantitative criteria (audience overlap, cost) with qualitative criteria (mechanism fit, brand safety). Give each criterion a weight. The weights must total 100. Score each organisation from 1 to 5 and calculate the weighted score.
+The weights are yours, but defend them. Move ten points from one criterion to another and check whether the ranking changes.
+
+SWOT AND STRATEGIC IMPLICATION
+Strengths and weaknesses are about the brand. Opportunities and threats are about the market. Label every line F, C or H. Finish with one strategic implication: the sentence that says what the SWOT changes in the plan.
+
+NORTH STAR METRIC
+Choose one metric that captures the value the product delivers to the persona, not a vanity number. Write the formula, the target, the time window, the data source and a guardrail metric that must not break. A good NSM moves when the persona gets value, not when the team posts more.
+
+MARKETING MIX
+Use six touchpoint types: paid, owned, earned, borrowed, human and physical. For each one, write the proof it gives, the AARRR stage it serves, the owner and the metric. If two touchpoints give the same proof, one is probably noise. If a touchpoint has no proof, it is a channel.
+
+CLIPPING SOURCING
+Compare the vendors on the same scope:
+- Which model: guaranteed CPM, verified CPM, per post with a guarantee, marketplace or in-house bounty?
+- What is the entry price, the minimum and the price per 1,000 views?
+- How are views verified, and can you open the link for every clip?
+- Who clears the rights and the disclosure?
+- What do you receive at the end?
+
+Recommend one vendor for a 5,000 EUR test and name the first risk to verify before signing.
+Then exchange your CLIPPING tab with another team. Review two strengths and two gaps, with the source for each comment. The review is part of the method, not a grade.
+
+PEER LEARNING
+The course uses pairs and triads. Interview a partner for the persona. Run benchmark triads: one presents, one challenges the evidence, one keeps time. Review another team's sourcing file. Score the same vendors as another team, compare the scores and explain the gap.
+
+ICE METHOD
+Score Impact, Confidence and Ease from 1 to 10. Ease 10 means very easy.
+ICE score = Impact × Confidence × Ease. A higher score means a higher priority.
+The formula is already in the workbook. Explain assumptions and never let a score override cost, rights or client approval.
+
+STEP 3. USE AI AS A CRITIC
+Open TEAM_GUIDE.md and copy the master prompt into your own AI assistant. In Gemini Notebook, add TEAM_GUIDE.md as a source and paste the prompt into the chat as well.
+Use AI to test your reasoning and improve the clarity of your work. Check every factual claim against its original source. Do not enter personal or confidential information.
+
+STEP 4. SAVE AND SUBMIT
+Save the shared workbook regularly. Submit the final .xlsx file according to the instructor's confirmed instructions. Keep a backup copy of the final file.
+
+This kit contains no real student data, no answer key and no private assessment.
